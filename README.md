@@ -4,7 +4,7 @@
 
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-networks-vpc)
 
-**Author:** juanm.h.t@outlook.com  
+**Author:** Juan Hernández  
 **Email:** juanm.h.t@outlook.com
 
 ---
@@ -92,16 +92,6 @@ Attaching an internet gateway to a VPC means enabling communication between the 
 ![Image](http://learn.nextwork.org/thoughtful_azure_glamorous_nectarine/uploads/aws-networks-vpc_4ae90410)
 
 ---
-
-## Using the AWS CLI
-
-### What I'm doing in this extension
-
-### Exploring CloudShell and CLI
-
-### Debugging my setup
-
-### Comparing CloudShell vs AWS Console
 
 ---
 
